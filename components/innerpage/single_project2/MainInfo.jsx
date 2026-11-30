@@ -20,7 +20,7 @@ function MainInfo({data}) {
           </div>
           <div className="col-lg-6 offset-lg-2 mt-5 mt-lg-0">
             <h6
-              className="fsz-24 fw-500 mt-4 mt-lg-0 wow fadeInUp slow"
+              className="fw-500 mt-4 mt-lg-0 wow fadeInUp slow"
               data-wow-delay="0.2s"
             >
              {data.description}

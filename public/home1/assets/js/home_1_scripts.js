@@ -102,10 +102,10 @@ $(document).ready(function () {
     autoplay: true,
     breakpoints: {
       0: {
-        slidesPerView: 2,
+        slidesPerView: 1,
       },
       480: {
-        slidesPerView: 2,
+        slidesPerView: 1,
       },
       787: {
         slidesPerView: 2,

@@ -310,3 +310,46 @@
     width: 60%;
   }
 }
+
+/* ===== Mobile: compact menu so it fits without scrolling ===== */
+@media (max-width: 767px) {
+  .overlay {
+    padding: 20px 20px 24px;
+  }
+
+  .logoWrap {
+    margin-bottom: 16px;
+  }
+
+  .logoWrap img {
+    height: 80px;
+  }
+
+  .primaryNav {
+    gap: 14px;
+    min-width: 0;
+  }
+
+  .primaryLink {
+    font-size: 1rem;
+  }
+}
+
+/* Very short screens */
+@media (max-width: 767px) and (max-height: 640px) {
+  .logoWrap {
+    margin-bottom: 10px;
+  }
+
+  .logoWrap img {
+    height: 64px;
+  }
+
+  .primaryNav {
+    gap: 10px;
+  }
+
+  .primaryLink {
+    font-size: 0.95rem;
+  }
+}

@@ -349,3 +349,7 @@ html body p[class*="fsz-"],
 html body .text[class*="fsz-"] {
   font-size: 16px !important;
 }
+
+.disclaimer-font{
+  font-size: 10px !important;
+}
