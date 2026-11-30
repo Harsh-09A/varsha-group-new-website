@@ -13,37 +13,25 @@ $(document).ready(function () {
   var swiper = new Swiper(".tc-header-style1 .header-slider", {
     slidesPerView: 1,
     spaceBetween: 0,
-    centeredSlides: true,
-    speed: 1500,
-    parallax: true,
+    effect: "fade",
+    fadeEffect: { crossFade: true },
+    speed: 1200,
+    loop: true,
+    grabCursor: true,
+    keyboard: true,
+    mousewheel: false,
+    autoplay: {
+      delay: 5000,
+      disableOnInteraction: false,
+      pauseOnMouseEnter: true,
+    },
     pagination: {
       el: ".header-slider .swiper-pagination",
-      type: "fraction",
+      clickable: true,
     },
     navigation: {
       nextEl: ".header-slider .swiper-button-next",
       prevEl: ".header-slider .swiper-button-prev",
-    },
-    mousewheel: false,
-    keyboard: true,
-    autoplay: {
-      delay: 6000,
-    },
-    loop: false,
-    on: {
-      init: function () {
-        var swiper = this;
-        for (var i = 0; i < swiper.slides.length; i++) {
-          $(swiper.slides[i])
-            .find(".img")
-            .attr({
-              "data-swiper-parallax": 0.75 * swiper.width,
-            });
-        }
-      },
-      resize: function () {
-        this.update();
-      },
     },
   });
 

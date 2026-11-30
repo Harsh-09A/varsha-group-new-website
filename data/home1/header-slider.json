@@ -1,9 +1,17 @@
 [
   {
-    "title": "archin",
-    "subTitle": "Architecture Design  Studio",
-    "desc": " We collaborate with clients to create buildings and environments in dialogue with culture and place. And become one of the country's leading architectural practices",
-    "img": "/home1/assets/img/head_slide1.jpg",
-    "video": "/home1/assets/videos/varsha-video.mp4"
+    "src": "/home1/assets/img/hero/hero-desktop-banner-1.jpg",
+    "mobileSrc": "/home1/assets/img/hero/hero-mobile-banner-1.jpg",
+    "alt": "Varsha Group - Hero 1"
+  },
+  {
+    "src": "/home1/assets/img/hero/hero-desktop-banner-2.jpg",
+    "mobileSrc": "/home1/assets/img/hero/hero-mobile-banner-2.jpg",
+    "alt": "Varsha Group - Hero 2"
+  },
+  {
+    "src": "/home1/assets/img/hero/hero-desktop-banner-3.jpg",
+    "mobileSrc": "/home1/assets/img/hero/hero-mobile-banner-3.jpg",
+    "alt": "Varsha Group - Hero 3"
   }
 ]

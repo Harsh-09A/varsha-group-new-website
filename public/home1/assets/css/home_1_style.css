@@ -199,9 +199,33 @@
     /* position: relative; */
     /* background-color: #333; */
     background-color: transparent;
+    padding: 0;
   }
   .tc-navbar-style1 .content {
     border: 0;
+    padding: 10px 0;
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+  /* logo: fixed small width, no desktop margin, vertically centred with the hamburger */
+  .tc-navbar-style1 .content .navbar-brand {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+    width: 96px;
+    max-width: 96px;
+    margin: 0;
+    padding: 0;
+  }
+  .tc-navbar-style1 .content .navbar-brand .logo {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .tc-navbar-style1 .content .hamburger-btn {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 0;
   }
   .tc-navbar-style1 .content .navbar-nav {
     margin: 20px 0;
@@ -210,117 +234,142 @@
     margin: 0;
   }
 }
-/* --------------- header style1 --------------- */
+/* --------------- header style1 (21:9 image slider) --------------- */
 .tc-header-style1 .header-slider {
   position: relative;
   overflow: hidden;
+  background: #111;
 }
 .tc-header-style1 .header-slider .swiper-slide {
   position: relative;
   overflow: hidden;
   width: 100%;
 }
-.tc-header-style1 .header-slider .swiper-slide-active {
-  position: relative;
-  z-index: 20;
-}
-.tc-header-style1 .header-slider .slider-controls {
-  position: absolute;
-  right: 40px;
-  bottom: 130px;
-  z-index: 20;
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  padding: 10px 20px;
-  border-radius: 30px;
-  color: #fff;
-}
-.tc-header-style1 .header-slider .slider-controls .swiper-button-next,
-.tc-header-style1 .header-slider .slider-controls .swiper-button-prev {
-  position: static;
-  height: -webkit-max-content;
-  height: -moz-max-content;
-  height: max-content;
-  -webkit-margin-start: 50px;
-          margin-inline-start: 50px;
-  font-size: 30px;
-}
-.tc-header-style1 .header-slider .slider-controls .swiper-button-next::after,
-.tc-header-style1 .header-slider .slider-controls .swiper-button-prev::after {
-  color: #fff;
-  position: relative;
-}
-.tc-header-style1 .header-slider .swiper-pagination {
-  position: absolute;
-  left: 4vw;
-  bottom: 120px;
-  color: #fff;
-  z-index: 30;
-  width: -webkit-max-content;
-  width: -moz-max-content;
-  width: max-content;
-}
-.tc-header-style1 .header-slider .swiper-pagination > span {
-  font-size: 30px;
-  font-weight: 100;
-  display: block;
-  margin: 10px 0;
-}
 .tc-header-style1 .slider-card {
   position: relative;
 }
 .tc-header-style1 .slider-card .img {
-  height: 650px;
   position: relative;
-  min-height: 100vh;
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  min-height: 420px; /* keeps navbar readable on narrow screens; image is cover-cropped */
 }
+.tc-header-style1 .slider-card .img .img-cover {
+  object-fit: cover;
+  object-position: center;
+}
+/* soft dark overlay + top gradient so the transparent navbar stays readable */
 .tc-header-style1 .slider-card .img::after {
   position: absolute;
   content: "";
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background-color: #000;
-  opacity: 30%;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0) 35%),
+    rgba(0, 0, 0, 0.15);
   pointer-events: none;
 }
-.tc-header-style1 .slider-card .info {
+/* arrows (bottom right) */
+.tc-header-style1 .header-slider .slider-controls {
   position: absolute;
-  left: 0;
+  right: 40px;
   bottom: 30px;
-  width: 100%;
   z-index: 20;
-  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
-.tc-header-style1 .slider-card .info h1 {
-  font-size: calc(12vw + 20px);
-  font-weight: 500;
-  line-height: 1;
-  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+.tc-header-style1 .header-slider .slider-controls .swiper-button-next,
+.tc-header-style1 .header-slider .slider-controls .swiper-button-prev {
+  position: static;
+  margin: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+.tc-header-style1 .header-slider .slider-controls .swiper-button-next:hover,
+.tc-header-style1 .header-slider .slider-controls .swiper-button-prev:hover {
+  background: var(--color-orange1, #ff481f);
+  border-color: var(--color-orange1, #ff481f);
+}
+.tc-header-style1 .header-slider .slider-controls .swiper-button-next::after,
+.tc-header-style1 .header-slider .slider-controls .swiper-button-prev::after {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+}
+/* dots (bottom left) */
+.tc-header-style1 .header-slider .swiper-pagination {
+  position: absolute;
+  left: 4vw;
+  right: auto;
+  bottom: 42px;
+  width: max-content;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tc-header-style1 .header-slider .swiper-pagination .swiper-pagination-bullet {
+  width: 28px;
+  height: 4px;
+  margin: 0 !important;
+  border-radius: 4px;
+  background: #fff;
+  opacity: 0.5;
+  transition: opacity 0.3s ease, width 0.3s ease, background 0.3s ease;
+}
+.tc-header-style1 .header-slider .swiper-pagination .swiper-pagination-bullet-active {
+  width: 52px;
+  opacity: 1;
+  background: var(--color-orange1, #ff481f);
 }
 
 @media screen and (max-width: 991px) {
   .tc-header-style1 .slider-card .img {
-    height: 550px;
-  }
-  .tc-header-style1 .slider-card .info {
-    bottom: 60px;
-  }
-  .tc-header-style1 .swiper-pagination {
-    display: none;
+    min-height: 360px;
   }
   .tc-header-style1 .header-slider .slider-controls {
-    bottom: 165px;
-    right: 0;
+    right: 16px;
+    bottom: 20px;
   }
-  .tc-header-style1 .header-slider .slider-controls .swiper-button-prev::after,
-.tc-header-style1 .header-slider .slider-controls .swiper-button-next::after {
-    font-size: 20px;
+  .tc-header-style1 .header-slider .swiper-pagination {
+    left: 16px;
+    bottom: 32px;
+  }
+  .tc-header-style1 .header-slider .slider-controls .swiper-button-next,
+  .tc-header-style1 .header-slider .slider-controls .swiper-button-prev {
+    width: 40px;
+    height: 40px;
+  }
+}
+/* mobile: portrait banners (941x1672) shown in their own ratio, nothing important gets cropped */
+@media screen and (max-width: 767px) {
+  .tc-header-style1 .slider-card .img {
+    aspect-ratio: 941 / 1672;
+    min-height: 0;
+    max-height: 100svh;
+  }
+  .tc-header-style1 .slider-card .img .img-cover {
+    object-position: center top;
+  }
+  /* swipe works on touch, so hide arrows and centre the dots */
+  .tc-header-style1 .header-slider .slider-controls {
+    display: none;
+  }
+  .tc-header-style1 .header-slider .swiper-pagination {
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+  }
+  .tc-header-style1 .header-slider .swiper-pagination .swiper-pagination-bullet {
+    width: 20px;
+  }
+  .tc-header-style1 .header-slider .swiper-pagination .swiper-pagination-bullet-active {
+    width: 36px;
   }
 }
 /* --------------- experience style1 --------------- */

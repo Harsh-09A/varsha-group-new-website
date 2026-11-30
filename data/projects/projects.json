@@ -5,7 +5,7 @@
         "slug": "balaji-sapphire",
         "status": "ongoing",
         "category": "residential",
-        "featured_image": "/uploads/project_imgs/Sapphire_Featured.jpg",
+        "featured_image": "/uploads/project_imgs/Sapphire_Featured_2.png",
         "gallery": [
             "/uploads/project_imgs/common_gallery_02.jpg",
             "/uploads/project_imgs/Sapphire_01.jpg",
@@ -390,6 +390,28 @@
         "featured_image": "/uploads/project_imgs/new_imgs/airoli-new-landmark.jpeg",
         "location": "Airoli",
         "rera_id": "Coming Soon",
-        "excerpt": "Most Premium Address in Airoli - Coming Soon."
+        "excerpt": "Airoli’s Most Prestigious Address Is Coming Soon, Redefining Luxury Living with Unparalleled Elegance."
+    },
+    {
+        "id": 17,
+        "title": "Varsha Verde",
+        "slug": "coming-soon",
+        "status": "upcoming",
+        "category": "residential",
+        "featured_image": "/uploads/project_imgs/new_imgs/Varsha_verde.png",
+        "location": "Airoli",
+        "rera_id": "Coming Soon",
+        "excerpt": "An iconic G+46 residential tower, set to become Airoli’s most prestigious address — Coming Soon!"
+    },
+    {
+        "id": 18,
+        "title": "Varsha Verve",
+        "slug": "coming-soon",
+        "status": "upcoming",
+        "category": "commercial",
+        "featured_image": "/uploads/project_imgs/new_imgs/Varsha_verve.png",
+        "location": "Airoli",
+        "rera_id": "Coming Soon",
+        "excerpt": "A landmark 35-storey commercial tower, bringing a new benchmark of business excellence — Now Launched!"
     }
 ]

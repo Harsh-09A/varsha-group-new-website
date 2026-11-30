@@ -1,13 +1,20 @@
-.footer-links li a {
-  color: #fff !important;
+/* ---------- Global typography ---------- */
+html body {
+  font-family: var(--font-body), system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
-.tc-header-style1 .swiper-wrapper {
-  transform: translate3d(0px, -50px, 0px) !important;
-  -webkit-transform: translate3d(0px, -50px, 0px) !important;
-  -moz-transform: translate3d(0px, -50px, 0px) !important;
-  -ms-transform: translate3d(0px, -50px, 0px) !important;
-  -o-transform: translate3d(0px, -50px, 0px) !important;
+html h1,
+html h2,
+html h3,
+html .fm-playfair {
+  font-family: var(--font-heading), system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.footer-links li a {
+  color: #fff !important;
 }
 
 .tc-footer-style1 .branch-card h5 {
@@ -142,7 +149,7 @@
    ========================== */
 
 .loan-docs {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--font-body), sans-serif;
   background-image: linear-gradient(180deg, #f1eee9, #f1eee999, #f1eee9);
   border-radius: 30px;
   overflow: hidden;

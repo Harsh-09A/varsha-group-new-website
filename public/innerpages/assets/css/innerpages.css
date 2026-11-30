@@ -997,7 +997,7 @@
 }
 .s-project-pg-style2 .tc-testimonials-style2 .content .testi-slider .testi-card .text {
   font-size: 70px;
-  font-family: "Instrument Serif", serif;
+  font-family: var(--font-heading), system-ui, sans-serif;
   line-height: 1.1;
 }
 .s-project-pg-style2 .main-video {
@@ -1796,7 +1796,7 @@
   -webkit-transform: translate(-50%, -50%);
           transform: translate(-50%, -50%);
   font-size: 70px;
-  font-family: "Instrument Serif", serif;
+  font-family: var(--font-heading), system-ui, sans-serif;
 }
 .about-pg-style1 .tc-header-preview .rotate-box .rotate-text {
   -webkit-animation: rotateText 20s linear infinite;
@@ -2074,7 +2074,7 @@
   font-weight: 200;
   -webkit-margin-end: 30px;
           margin-inline-end: 30px;
-  font-family: "Instrument Serif", serif;
+  font-family: var(--font-heading), system-ui, sans-serif;
 }
 .about-pg-style1 .tc-process-style2 .accordion-item .accordion-button::after {
   background-image: none;
@@ -3044,7 +3044,7 @@
   -webkit-transform: translate(-50%, -50%);
           transform: translate(-50%, -50%);
   font-size: 70px;
-  font-family: "Instrument Serif", serif;
+  font-family: var(--font-heading), system-ui, sans-serif;
 }
 .portfolio-pg-style1 .tc-header-preview .rotate-box .rotate-text {
   -webkit-animation: rotateText 20s linear infinite;
@@ -3293,7 +3293,7 @@
   -webkit-transform: translate(-50%, -50%);
           transform: translate(-50%, -50%);
   font-size: 70px;
-  font-family: "Instrument Serif", serif;
+  font-family: var(--font-heading), system-ui, sans-serif;
 }
 .contact-pg-style1 .tc-header-preview .rotate-box .rotate-text {
   -webkit-animation: rotateText 20s linear infinite;
@@ -3542,7 +3542,7 @@
   -webkit-transform: translate(-50%, -50%);
           transform: translate(-50%, -50%);
   font-size: 70px;
-  font-family: "Instrument Serif", serif;
+  font-family: var(--font-heading), system-ui, sans-serif;
 }
 .blog-pg-style1 .tc-header-preview .rotate-box .rotate-text {
   -webkit-animation: rotateText 20s linear infinite;
@@ -3729,4 +3729,84 @@ position: absolute;
     max-width: 220px;
     -webkit-margin-end: 100px;
     margin-inline-end: 100px;
+}
+
+/* ======== Harsh Custom: smaller page headings + mobile navbar alignment ======== */
+
+/* Inner page hero heading (About Us, Contact, Projects, Blogs, etc.) */
+.inner-pages-style1 .tc-header-preview .slider-card .info h1 {
+  font-size: clamp(34px, 4.5vw, 72px) !important;
+  line-height: 1.1 !important;
+  letter-spacing: -0.01em;
+  margin-bottom: 0;
+}
+.inner-pages-style1 .tc-header-preview .slider-card .info h5 {
+  font-size: clamp(14px, 1.4vw, 22px) !important;
+}
+
+@media screen and (max-width: 991px) {
+  .inner-pages-style1 .tc-header-preview .slider-card .info h1 {
+    font-size: clamp(30px, 9vw, 44px) !important;
+  }
+  .inner-pages-style1 .tc-header-preview .slider-card .info h5 {
+    font-size: 14px !important;
+    margin-top: 0 !important;
+  }
+
+  /* Navbar: logo (left) + hamburger (right), vertically centered on one line */
+  .inner-pages-style1 .tc-navbar-style1 {
+    padding: 12px 16px !important;
+  }
+  .inner-pages-style1 .tc-navbar-style1 .content {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100%;
+  }
+  .inner-pages-style1 .tc-navbar-style1 .content .navbar-brand {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+    max-width: 110px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .inner-pages-style1 .tc-navbar-style1 .content .navbar-brand img.logo {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+  }
+  .inner-pages-style1 .tc-navbar-style1 .hamburger-btn {
+    flex: 0 0 auto;
+    margin: 0 !important;
+    padding: 0;
+    align-self: center;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .inner-pages-style1 .tc-navbar-style1 {
+    padding: 10px 14px !important;
+  }
+  .inner-pages-style1 .tc-navbar-style1 .content .navbar-brand {
+    max-width: 90px !important;
+  }
+}
+
+/* ======== Harsh Custom: shorter inner-page hero on desktop ======== */
+@media screen and (min-width: 992px) {
+  .inner-pages-style1 .tc-header-preview .slider-card .img {
+    height: 72vh !important;
+    min-height: 520px !important;
+  }
+  .inner-pages-style1 .tc-header-preview .slider-card .info {
+    bottom: 20px;
+  }
+  .inner-pages-style1 .tc-header-preview .features-txt {
+    margin-top: 30px;
+  }
 }

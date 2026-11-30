@@ -65,7 +65,7 @@ function Footer() {
             </div>
             <div className="col-lg-3 ps-5">
               <div className="branch-card">
-                <h5 className="mb-20 mt-5 mt-lg-0 fw-600"> Buyer's Guide </h5>
+                <h5 className="mb-20 mt-5 mt-lg-0 fw-600"> Help Center </h5>
                 <ul className="footer-links">
                   <li>
                     <a href="/gst"> GST </a>
@@ -83,7 +83,7 @@ function Footer() {
                     <a href="/nri"> NRI Corner</a>
                   </li>
                   <li>
-                    <a href="/loan-calculator"> Loan Calculator</a>
+                    <a href="/loan-calculator"> EMI Calculator</a>
                   </li>
                 </ul>
               </div>

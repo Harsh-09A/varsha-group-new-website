@@ -506,7 +506,7 @@
 .tc-flawless-style5 .flawless .flex-accordion .acc-list .acc-li .panel-inner .acc-title .numb {
   font-size: 72px;
   line-height: 1;
-  font-family: "Instrument Serif", serif;
+  font-family: var(--font-heading), system-ui, sans-serif;
 }
 .tc-flawless-style5 .flawless .flex-accordion .acc-list .acc-li .panel-inner .acc-title .txt {
   font-size: 14px;
@@ -796,7 +796,7 @@
   font-weight: 400;
   line-height: 250px;
   margin-bottom: 50px;
-  font-family: "Instrument Serif", serif;
+  font-family: var(--font-heading), system-ui, sans-serif;
 }
 .tc-location-style5 .location-slider .slider-card .content .info h2 {
   font-size: 72px;
@@ -1375,7 +1375,7 @@
   color: #fff;
 }
 .home-style5 h1, .home-style5 h2, .home-style5 h3, .home-style5 .sub-font {
-  font-family: "Instrument Serif", serif;
+  font-family: var(--font-heading), system-ui, sans-serif;
 }
 
 @media screen and (max-width: 991px) {

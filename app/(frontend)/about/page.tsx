@@ -38,8 +38,8 @@ export default function AboutPage() {
           <main>
             <About />
             <Process />
-            <TeamSection/>
             <FoundersMessage/>
+            <TeamSection/>
 
             {/* <Projects /> */}
             <Awards />

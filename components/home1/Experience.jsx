@@ -53,7 +53,7 @@ function Experience() {
           </div> */}
         </div>
       </div>
-      <img src="/home1/assets/img/c_line.png" alt="" className="c-line wow" />
+      {/* <img src="/home1/assets/img/c_line.png" alt="" className="c-line wow" /> */}
     </section>
   );
 }
