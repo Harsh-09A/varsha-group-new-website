@@ -331,3 +331,21 @@ section {
 .upcoming-img{
   height: 100% !important;
 }
+/* ---------- Consistent paragraph font size (16px) ---------- */
+html body p,
+html body .text,
+html body .desc,
+html body .txt,
+html body .loan-docs__subheading,
+html body footer .footer-links li a,
+html body footer .foot p,
+html body .tc-footer-style1 .info-side .text {
+  font-size: 16px !important;
+  line-height: 1.7;
+}
+
+/* Utility font-size classes on paragraph elements */
+html body p[class*="fsz-"],
+html body .text[class*="fsz-"] {
+  font-size: 16px !important;
+}
