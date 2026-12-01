@@ -378,7 +378,9 @@
   margin-bottom: 100px;
 }
 .portfolio-pg-style1 .tc-latest-cases-style1 .content .case-card .img {
-  height: 400px;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
   border-radius: 15px;
   overflow: hidden;
   display: block;
@@ -428,7 +430,8 @@
     margin-bottom: 50px;
   }
   .portfolio-pg-style1 .tc-latest-cases-style1 .content .case-card .img {
-    height: 250px;
+    aspect-ratio: 1 / 1;
+    height: auto;
   }
 }
 /* --------------- footer style1 --------------- */
