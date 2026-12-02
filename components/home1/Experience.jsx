@@ -17,7 +17,7 @@ function Experience() {
           <div className="col-lg-3">
             <div className="img wow ">
               <img
-                src="/varsha/Varsha-Group-Home-Page.png"
+                src="/varsha/golden-hour-over-navi-mumbai.png"
                 alt=""
                 className="img-cover"
               />

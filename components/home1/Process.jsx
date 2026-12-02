@@ -158,7 +158,7 @@ function Process() {
               <div className="img wow">
                 <img
                   // src="/home1/assets/img/process.jpg"
-                  src="/varsha/Varsha-Group-building-trust.jpeg"
+                  src="/varsha/navi-mumbai-golden-hour-skyline.png"
                   alt=""
                   className="img-cover"
                 />
